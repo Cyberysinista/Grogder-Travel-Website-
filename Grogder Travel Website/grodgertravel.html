@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grogder Travel | Your Dream Vacation Awaits</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo"><i class="fas fa-globe-americas"></i>Grogder<span>Travel</span></a>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#offers">Special Offers</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#currency-converter-page">Currency Converter</a></li>
+                    <li><a href="#" id="admin-login-link" class="admin-login-btn">Admin</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Admin Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+            <h3>Admin Login</h3>
+            <form id="login-form">
+                <input type="text" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+            <p style="margin-top:1rem; font-size:0.9rem; color:var(--gray);">Default: admin / admin123</p>
+        </div>
+    </div>
+
+    <!-- All Public Sections Wrapper -->
+    <div id="public-sections">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Discover Your Next Adventure</h1>
+                <p>Explore the world with Grogder Travel's expertly crafted travel experiences. From tropical beaches to mountain retreats, we create memories that last a lifetime.</p>
+                <div class="hero-buttons">
+                    <a href="#destinations" class="btn">Explore Destinations</a>
+                    <a href="#booking" class="btn btn-accent">Book Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destinations Section -->
+        <section id="destinations" class="section destinations">
+            <div class="container">
+                <h2 class="section-title">Popular <span>Destinations</span></h2>
+                <div class="destinations-grid">
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=600" alt="Bali, Indonesia - Gate of Heaven">
+                        </div>
+                        <div class="destination-content">
+                            <h3>Bali, Indonesia</h3>
+                            <p>Experience the perfect blend of culture, beaches, and spirituality in the Island of Gods.</p>
+                            <div class="destination-price">
+                                <span class="price">$1,299</span>
+                                <a href="#booking" class="btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1503104834685-7205e8607eb9?w=600" alt="Santorini, Greece - Oia village">
+                        </div>
+                        <div class="destination-content">
+                            <h3>Santorini, Greece</h3>
+                            <p>Whitewashed buildings, blue domes, and stunning sunsets await in this Aegean paradise.</p>
+                            <div class="destination-price">
+                                <span class="price">$1,899</span>
+                                <a href="#booking" class="btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1493787039806-2edcbe808750?w=600" alt="Kyoto, Japan - Fushimi Inari shrine">
+                        </div>
+                        <div class="destination-content">
+                            <h3>Kyoto, Japan</h3>
+                            <p>Immerse yourself in traditional Japanese culture with ancient temples and beautiful gardens.</p>
+                            <div class="destination-price">
+                                <span class="price">$2,199</span>
+                                <a href="#booking" class="btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section services">
+            <div class="container">
+                <h2 class="section-title">Our <span>Services</span></h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <h3>Flight Bookings</h3>
+                        <p>We find the best flight deals to get you to your dream destination without breaking the bank.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hotel"></i>
+                        </div>
+                        <h3>Hotel Reservations</h3>
+                        <p>From luxury resorts to cozy boutique hotels, we secure the perfect accommodation for your stay.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                        <h3>Custom Itineraries</h3>
+                        <p>Our travel experts create personalized itineraries tailored to your interests and preferences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offers -->
+        <section id="offers" class="section offers">
+            <div class="container">
+                <h2 class="section-title">Special <span>Offers</span></h2>
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Maldives Package">
+                    </div>
+                    <div class="offer-content">
+                        <span class="offer-tag">Limited Time</span>
+                        <h3>Maldives Paradise Escape</h3>
+                        <p>Enjoy 7 nights in an overwater bungalow with all-inclusive dining, spa treatments, and unlimited water activities. This exclusive package includes round-trip flights and private transfers.</p>
+                        <div class="destination-price">
+                            <span class="price">$2,499 <small>(was $3,200)</small></span>
+                            <a href="#booking" class="btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1580502304784-8985b7eb7260?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="European Tour">
+                    </div>
+                    <div class="offer-content">
+                        <span class="offer-tag">Early Bird</span>
+                        <h3>European Grand Tour</h3>
+                        <p>Visit 5 countries in 14 days with our expertly guided tour. Includes accommodation, most meals, transportation between cities, and exclusive access to popular attractions.</p>
+                        <div class="destination-price">
+                            <span class="price">$3,799 <small>(save $600)</small></span>
+                            <a href="#booking" class="btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking" class="section booking">
+            <div class="container">
+                <h2 class="section-title">Book Your <span>Vacation</span></h2>
+                <div class="booking-form">
+                    <form id="bookingForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="book-name">Full Name *</label>
+                                <input type="text" id="book-name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="book-email">Email *</label>
+                                <input type="email" id="book-email" placeholder="Your Email" required>
+                                <div class="error-message" id="bookEmailError"></div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="book-phone">Phone *</label>
+                                <input type="tel" id="book-phone" placeholder="Your Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="book-destination">Destination *</label>
+                                <select id="book-destination" required>
+                                    <option value="">Select a destination</option>
+                                    <option value="bali">Bali, Indonesia</option>
+                                    <option value="santorini">Santorini, Greece</option>
+                                    <option value="kyoto">Kyoto, Japan</option>
+                                    <option value="maldives">Maldives</option>
+                                    <option value="europe">European Tour</option>
+                                    <option value="caribbean">Caribbean Cruise</option>
+                                    <option value="other">Other (please specify)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <!-- Custom destination input (hidden by default) -->
+                        <div id="custom-destination-group" class="form-group hidden">
+                            <label for="custom-destination">Please type your destination *</label>
+                            <input type="text" id="custom-destination" placeholder="Enter your desired destination">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="book-start">Travel Start Date *</label>
+                                <input type="date" id="book-start" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="book-end">Travel End Date *</label>
+                                <input type="date" id="book-end" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="book-adults">Adults (18+) *</label>
+                                <input type="number" id="book-adults" min="1" value="2" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="book-children">Children (under 18)</label>
+                                <input type="number" id="book-children" min="0" value="0">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="book-requests">Special Requests (dietary, accessibility, etc.)</label>
+                            <textarea id="book-requests" placeholder="Tell us any special requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn">Submit Booking</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section testimonials">
+            <div class="container">
+                <h2 class="section-title">Traveler <span>Reviews</span></h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-text">
+                            <p>"Our honeymoon in Bali was absolutely magical! Grogder Travel took care of every detail, from the romantic private dinner on the beach to the cultural tours. We couldn't have asked for a better experience."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Sarah Johnson">
+                            </div>
+                            <div class="author-details">
+                                <h4>Sarah Johnson</h4>
+                                <p>Bali Honeymoon</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-text">
+                            <p>"The European tour exceeded all our expectations. Our guide was knowledgeable, the accommodations were excellent, and we saw so much in just two weeks. Already planning our next trip with Grogder Travel!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen">
+                            </div>
+                            <div class="author-details">
+                                <h4>Michael Chen</h4>
+                                <p>European Grand Tour</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-text">
+                            <p>"As a solo traveler, I was nervous about visiting Japan, but Grogder Travel created the perfect itinerary. They connected me with local guides and ensured I had support throughout my journey."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Jessica Williams">
+                            </div>
+                            <div class="author-details">
+                                <h4>Jessica Williams</h4>
+                                <p>Japan Cultural Tour</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title">Plan Your <span>Journey</span></h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h2>Let's Create Your Dream Vacation</h2>
+                        <p>Our travel experts are ready to help you plan the perfect getaway. Contact us for personalized recommendations and exclusive deals.</p>
+                        <ul class="contact-details">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Robins Bay, St Mary, P.O Box</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone"></i>
+                                <span><a href="tel:+18767724023">+1-876-772-4023</a></span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span><a href="mailto:grodger1travel@gmail.com">grodger1travel@gmail.com</a></span>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span>Mon-Fri: 9am - 7pm | Sat: 10am - 4pm</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="Your Email" required>
+                                <div class="error-message" id="emailError"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="destination">Destination Interest</label>
+                                <select id="destination">
+                                    <option value="">Select a destination</option>
+                                    <option value="bali">Bali, Indonesia</option>
+                                    <option value="santorini">Santorini, Greece</option>
+                                    <option value="kyoto">Kyoto, Japan</option>
+                                    <option value="maldives">Maldives</option>
+                                    <option value="europe">European Tour</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="travel-date">Preferred Travel Date</label>
+                                <input type="date" id="travel-date">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Travel Plans & Questions</label>
+                                <textarea id="message" placeholder="Tell us about your dream vacation..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn">Send Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Currency Converter Page -->
+        <section id="currency-converter-page" class="section currency-converter-page">
+            <div class="container">
+                <h2 class="section-title">Currency <span>Converter</span></h2>
+                
+                <div class="converter-container">
+                    <div class="converter-card">
+                        <div class="converter-header">
+                            <h3>Real-Time Currency Converter</h3>
+                            <p class="last-update">Rates updated: <span id="rate-update-time">Loading...</span></p>
+                        </div>
+                        
+                        <div class="converter-body">
+                            <div class="input-group">
+                                <div class="amount-input">
+                                    <label for="converter-amount">Amount</label>
+                                    <input type="number" id="converter-amount" value="100" min="1" step="0.01">
+                                </div>
+                                
+                                <div class="currency-selector">
+                                    <div class="from-currency">
+                                        <label for="converter-from">From</label>
+                                        <select id="converter-from">
+                                            <option value="USD" selected>USD - US Dollar</option>
+                                            <option value="EUR">EUR - Euro</option>
+                                            <option value="GBP">GBP - British Pound</option>
+                                            <option value="JPY">JPY - Japanese Yen</option>
+                                            <option value="CAD">CAD - Canadian Dollar</option>
+                                            <option value="AUD">AUD - Australian Dollar</option>
+                                            <option value="CHF">CHF - Swiss Franc</option>
+                                            <option value="CNY">CNY - Chinese Yuan</option>
+                                            <option value="INR">INR - Indian Rupee</option>
+                                            <option value="MXN">MXN - Mexican Peso</option>
+                                            <option value="JMD">JMD - Jamaican Dollar</option>
+                                        </select>
+                                        <div class="flag-container">
+                                            <span id="from-flag" class="flag">🇺🇸</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="swap-container">
+                                        <button id="swap-btn" class="swap-btn">
+                                            <i class="fas fa-exchange-alt"></i>
+                                        </button>
+                                    </div>
+                                    
+                                    <div class="to-currency">
+                                        <label for="converter-to">To</label>
+                                        <select id="converter-to">
+                                            <option value="EUR" selected>EUR - Euro</option>
+                                            <option value="USD">USD - US Dollar</option>
+                                            <option value="GBP">GBP - British Pound</option>
+                                            <option value="JPY">JPY - Japanese Yen</option>
+                                            <option value="CAD">CAD - Canadian Dollar</option>
+                                            <option value="AUD">AUD - Australian Dollar</option>
+                                            <option value="CHF">CHF - Swiss Franc</option>
+                                            <option value="CNY">CNY - Chinese Yuan</option>
+                                            <option value="INR">INR - Indian Rupee</option>
+                                            <option value="MXN">MXN - Mexican Peso</option>
+                                            <option value="JMD">JMD - Jamaican Dollar</option>
+                                        </select>
+                                        <div class="flag-container">
+                                            <span id="to-flag" class="flag">🇪🇺</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <button id="converter-btn" class="btn convert-btn">
+                                    <i class="fas fa-calculator"></i> Convert
+                                </button>
+                            </div>
+                            
+                            <div class="result-section">
+                                <div class="result-box">
+                                    <div class="result-amount">
+                                        <span id="original-amount">100 USD</span>
+                                        <i class="fas fa-equals"></i>
+                                        <span id="converted-amount">Loading...</span>
+                                    </div>
+                                    <div class="exchange-rate">
+                                        1 USD = <span id="exchange-rate">0.00 EUR</span>
+                                    </div>
+                                    <div class="last-updated">
+                                        Last updated: <span id="converter-update-time">--</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="converter-footer">
+                            <h4>Popular Currency Conversions</h4>
+                            <div class="popular-conversions" id="popular-conversions">
+                                <!-- Will be populated by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="exchange-rates-table">
+                        <h3>Live Exchange Rates</h3>
+                        <table id="exchange-rates-table">
+                            <thead>
+                                <tr>
+                                    <th>Currency</th>
+                                    <th>Code</th>
+                                    <th>Rate (USD)</th>
+                                    <th>24h Change</th>
+                                </tr>
+                            </thead>
+                            <tbody id="rates-table-body">
+                                <!-- Will be populated by JavaScript -->
+                            </tbody>
+                        </table>
+                        <div class="table-footer">
+                            <p>Base Currency: <strong>USD</strong></p>
+                            <p>Source: ExchangeRate-API</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="currency-info">
+                    <h3>Travel Currency Tips</h3>
+                    <div class="tips-grid">
+                        <div class="tip-card">
+                            <i class="fas fa-credit-card"></i>
+                            <h4>Use Local Currency</h4>
+                            <p>Always choose to pay in local currency when using credit cards abroad to avoid poor exchange rates.</p>
+                        </div>
+                        <div class="tip-card">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <h4>Withdraw Cash</h4>
+                            <p>Use ATMs for better rates than airport currency exchanges, but check your bank's foreign transaction fees.</p>
+                        </div>
+                        <div class="tip-card">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Monitor Rates</h4>
+                            <p>Keep an eye on exchange rates before your trip and exchange money when rates are favorable.</p>
+                        </div>
+                        <div class="tip-card">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h4>Use Apps</h4>
+                            <p>Download currency converter apps for real-time rates while traveling without data.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Admin Panel (hidden initially) -->
+    <div id="admin-panel" class="hidden">
+        <div class="container">
+            <div class="admin-panel">
+                <h2>Admin Dashboard <button id="logout-btn" class="logout-btn">Logout</button></h2>
+                
+                <h3>Contact Submissions</h3>
+                <table class="admin-table" id="contact-submissions-table">
+                    <thead>
+                        <tr><th>Name</th><th>Email</th><th>Destination</th><th>Travel Date</th><th>Message</th></tr>
+                    </thead>
+                    <tbody id="contact-submissions-body"></tbody>
+                </table>
+                
+                <h3>Bookings</h3>
+                <table class="admin-table" id="bookings-table">
+                    <thead>
+                        <tr><th>ID</th><th>Name</th><th>Email</th><th>Destination</th><th>Dates</th><th>Status</th></tr>
+                    </thead>
+                    <tbody id="bookings-body"></tbody>
+                </table>
+
+                <!-- Change Credentials Section -->
+                <div class="change-credentials">
+                    <h3>Change Login Credentials</h3>
+                    <form id="change-credentials-form">
+                        <div class="form-group">
+                            <label for="current-password">Current Password</label>
+                            <input type="password" id="current-password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="new-username">New Username (leave blank to keep current)</label>
+                            <input type="text" id="new-username">
+                        </div>
+                        <div class="form-group">
+                            <label for="new-password">New Password</label>
+                            <input type="password" id="new-password">
+                        </div>
+                        <div class="form-group">
+                            <label for="confirm-password">Confirm New Password</label>
+                            <input type="password" id="confirm-password">
+                        </div>
+                        <button type="submit" class="btn">Update Credentials</button>
+                        <div id="credential-message" style="margin-top: 0.5rem; color: var(--primary);"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Grogder Travel</h3>
+                    <p>Creating unforgettable travel experiences since 2010. Your journey of a lifetime starts with us.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#offers">Special Offers</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                        <li><a href="#testimonials">Traveler Reviews</a></li>
+                        <li><a href="#currency-converter-page">Currency Converter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Popular Destinations</h3>
+                    <ul class="footer-links">
+                        <li><a href="#booking">Bali, Indonesia</a></li>
+                        <li><a href="#booking">Santorini, Greece</a></li>
+                        <li><a href="#booking">Kyoto, Japan</a></li>
+                        <li><a href="#booking">Maldives</a></li>
+                        <li><a href="#booking">European Tours</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for travel inspiration, exclusive deals, and tips from our experts.</p>
+                    <form id="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" id="newsletter-email" placeholder="Your Email" required>
+                            <div class="error-message" id="newsletterError"></div>
+                        </div>
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Currency Converter in Footer -->
+            <div class="currency-converter-footer">
+                <h4>Currency Converter</h4>
+                <div class="currency-form">
+                    <input type="number" id="amount" placeholder="Amount" value="100" min="1">
+                    <select id="from-currency">
+                        <option value="USD" selected>USD - US Dollar</option>
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="GBP">GBP - British Pound</option>
+                        <option value="JPY">JPY - Japanese Yen</option>
+                        <option value="CAD">CAD - Canadian Dollar</option>
+                        <option value="AUD">AUD - Australian Dollar</option>
+                        <option value="JMD">JMD - Jamaican Dollar</option>
+                    </select>
+                    <span class="swap-btn" id="swap-currencies" aria-label="Swap currencies">⇄</span>
+                    <select id="to-currency">
+                        <option value="EUR" selected>EUR - Euro</option>
+                        <option value="USD">USD - US Dollar</option>
+                        <option value="GBP">GBP - British Pound</option>
+                        <option value="JPY">JPY - Japanese Yen</option>
+                        <option value="CAD">CAD - Canadian Dollar</option>
+                        <option value="AUD">AUD - Australian Dollar</option>
+                        <option value="JMD">JMD - Jamaican Dollar</option>
+                    </select>
+                    <button id="convert-btn">Convert</button>
+                </div>
+                <div id="conversion-result" class="result"></div>
+                <div id="last-updated" class="update-info"></div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Grogder Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
